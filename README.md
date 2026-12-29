@@ -1,93 +1,115 @@
-# Tobacco Factory Operations & Financial Analysis
+<div align="center">
+
+# Tobacco Factory Operations
+## Inventory & Financial Analytics
+
+An Excel-Based Business Intelligence & Data Analytics Project
+
+[![Microsoft Excel](https://img.shields.io/badge/Microsoft_Excel-107C41?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
+![Data Analytics](https://img.shields.io/badge/Data_Analytics-2563EB?style=for-the-badge)
+![Business Intelligence](https://img.shields.io/badge/Business_Intelligence-F59E0B?style=for-the-badge)
+
+![Project Type](https://img.shields.io/badge/Project-Manufacturing_Analytics-334155?style=flat-square)
+![Dashboards](https://img.shields.io/badge/Dashboard_Previews-04-16A34A?style=flat-square)
+![Reporting](https://img.shields.io/badge/Reporting-Inventory_%26_Finance-2563EB?style=flat-square)
+
+<br>
+
+[Project Overview](#project-overview) •
+[Key Metrics](#key-performance-indicators) •
+[Dashboards](#dashboard-gallery) •
+[Insights](#key-business-insights) •
+[Download](#project-file)
+
+<br>
+
+<a href="./tobacco%20factorry%20project.xlsx?raw=true">
+  <img src="https://img.shields.io/badge/DOWNLOAD_EXCEL_WORKBOOK-107C41?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Download Excel Workbook">
+</a>
+
+</div>
+
+---
 
 ## Project Overview
 
-This Microsoft Excel project analyzes raw material inventory, factory accounts, staff-related expenses, and operational performance using structured datasets, KPI summaries, charts, and interactive dashboards.
+This project delivers an Excel-based analytical solution for monitoring manufacturing operations, raw material inventory, financial performance, and operational expenditure.
 
-## Project Objectives
+It demonstrates the transformation of raw business data into structured reports, meaningful KPIs, and visual dashboards that support operational decision-making.
 
-- Monitor opening, received, issued, and closing stock quantities
-- Analyze factory income and expenses
-- Review expenses by category and payment method
-- Analyze staff-related expenses
-- Create KPI-based operational and financial dashboards
-- Support data-driven business decision-making
+| Project Information | Details |
+| :--- | :--- |
+| Industry | Manufacturing |
+| Domain | Inventory & Financial Analytics |
+| Primary Tool | Microsoft Excel |
+| Analysis Type | Descriptive & Operational Analytics |
+| Deliverables | Analytical Workbook & Dashboard Reports |
 
-## Workbook Contents
+---
 
-- **Raw Materials:** Inventory movement and closing stock analysis
-- **Accounts:** Income, expenses, payment methods, tax, and VAT records
-- **Staff Expense:** Staff-wise expense analysis
-- **Analysis:** KPI calculations and summarized business analysis
-- **Raw Materials Dashboard:** Visual inventory analysis
-- **Accounts Dashboard:** Visual financial and expense analysis
+## Key Performance Indicators
 
-## Tools and Techniques Used
+<div align="center">
 
-- Microsoft Excel
-- Data Cleaning and Data Organization
+| Total Income | Total Expenses | Income Less Expenses |
+| :---: | :---: | :---: |
+| **5,340,945** | **4,324,725** | **1,016,220** |
+
+| Expense-to-Income Ratio | Income Less Expenses / Income |
+| :---: | :---: |
+| **80.97%** | **19.03%** |
+
+</div>
+
+> Financial indicators are derived from the published dashboard values. Currency is not specified in the dashboard preview.
+
+---
+
+## Business Problem
+
+Manufacturing operations generate large volumes of inventory and financial records. Without structured reporting, identifying stock availability, expenditure patterns, and operational inefficiencies can become challenging.
+
+This project addresses four core analytical areas.
+
+| Analytical Area | Business Focus |
+| :--- | :--- |
+| Inventory Management | Track raw material stock movement |
+| Financial Performance | Compare income and expenditure |
+| Expense Analysis | Identify major expenditure categories |
+| Operational Monitoring | Analyze payment and staff expense patterns |
+
+---
+
+## Technical Skills & Tools
+
+<div align="center">
+
+![Excel](https://img.shields.io/badge/Excel-107C41?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-2563EB?style=flat-square)
+![PivotTables](https://img.shields.io/badge/PivotTables-7C3AED?style=flat-square)
+![PivotCharts](https://img.shields.io/badge/PivotCharts-EA580C?style=flat-square)
+![KPIs](https://img.shields.io/badge/KPI_Reporting-0891B2?style=flat-square)
+![Visualization](https://img.shields.io/badge/Data_Visualization-DB2777?style=flat-square)
+
+</div>
+
+- Data Cleaning and Organization
 - Excel Formulas and Functions
+- Exploratory Data Analysis
 - PivotTables and PivotCharts
-- KPI Analysis
-- Inventory Analysis
+- Operational KPI Analysis
 - Financial and Expense Analysis
-- Dashboard Design
-- Business Reporting
+- Business Dashboard Development
+- Analytical Reporting
 
-## Key Analysis Areas
+---
 
-- Total opening stock
-- Total received quantity
-- Total issued quantity
-- Closing stock position
-- Material-wise inventory movement
-- Income and expense comparison
-- Expense category distribution
-- Staff expense patterns
-- Payment method analysis
-- Monthly financial performance
+## Analytical Workflow
 
-## Dataset and Project File
-
-[View the Dataset and Excel Project](https://github.com/junaedali/Excel/commit/7ed3c5d6dd801efec5c55ba83323edbcd733f6db)
-
-## Dashboard Preview
-
-### Dashboard 1
-
-[![Dashboard 1](./Capture.PNG)](https://github.com/junaedali/Excel/blob/main/Capture.PNG)
-
-### Dashboard 2
-
-[![Dashboard 2](./Capture2.PNG)](https://github.com/junaedali/Excel/blob/main/Capture2.PNG)
-
-### Dashboard 3
-
-[![Dashboard 3](./Capture3.PNG)](https://github.com/junaedali/Excel/blob/main/Capture3.PNG)
-
-### Dashboard 4
-
-[![Dashboard 4](./Capture4.PNG)](https://github.com/junaedali/Excel/blob/main/Capture4.PNG)
-
-## Dashboard Links
-
-- [View Dashboard 1](https://github.com/junaedali/Excel/blob/main/Capture.PNG)
-- [View Dashboard 2](https://github.com/junaedali/Excel/blob/main/Capture2.PNG)
-- [View Dashboard 3](https://github.com/junaedali/Excel/blob/main/Capture3.PNG)
-- [View Dashboard 4](https://github.com/junaedali/Excel/blob/main/Capture4.PNG)
-
-## Key Insights
-
-- Raw material stock movement can be monitored through opening, received, issued, and closing quantities.
-- The financial dashboard provides a clear comparison between income and expenses.
-- Expense categories and payment methods help identify major areas of operational spending.
-- Staff expense analysis supports better workforce cost monitoring.
-- Interactive dashboards make the business information easier to understand and present.
-
-## Author
-
-**Junaed Ali**
-
-### Connect with Me
-
-- GitHub: [junaedali](https://github.com/junaedali)
+```mermaid
+flowchart LR
+    A[Raw Data] --> B[Data Preparation]
+    B --> C[Data Analysis]
+    C --> D[KPI Calculation]
+    D --> E[Dashboard]
+    E --> F[Business Insights]
